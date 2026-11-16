@@ -14,7 +14,7 @@ const port = process.env.PORT || 3004;
 // Override with CLIENT_ORIGIN="https://site1.com,https://site2.com".
 const allowedOrigins = (
   process.env.CLIENT_ORIGIN ||
-  "https://evangadiforump.netlify.app,http://localhost:5173"
+  "https://kewani-evangadi-forum-app.vercel.app,https://evangadiforump.netlify.app,http://localhost:5173"
 )
   .split(",")
   .map((origin) => origin.trim());
